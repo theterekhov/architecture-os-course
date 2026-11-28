@@ -10,7 +10,7 @@
 
 Файлы:
 
-- `report.pdf`: итоговый отчёт, 14 пт, отступ 1 см;
+- `Терехов_МА.pdf`: итоговый отчёт, 14 пт, отступ 1 см;
 - `report.typ`: исходник отчёта;
 - `encoder.py`: расчёт выходов, таблица истинности, временные диаграммы;
 - `truth_table.md`: таблица истинности;
@@ -24,7 +24,7 @@
 python3 encoder.py
 python3 make_schematic.py
 python3 make_report.py
-typst compile report.typ report.pdf
+typst compile report.typ Терехов_МА.pdf
 ```
 
 Источники:
