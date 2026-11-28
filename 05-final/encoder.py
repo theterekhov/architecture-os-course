@@ -54,9 +54,9 @@ def waveform_svg(path):
     height = top + row_height * len(SIGNALS) + 70
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
-        f'viewBox="0 0 {width} {height}" font-family="DejaVu Sans, sans-serif" font-size="12">',
+        f'viewBox="0 0 {width} {height}" font-family="DejaVu Sans, sans-serif" font-size="16">',
         '<rect width="100%" height="100%" fill="white"/>',
-        f'<text x="{width / 2}" y="26" text-anchor="middle" font-size="15">'
+        f'<text x="{width / 2}" y="26" text-anchor="middle" font-size="17">'
         'Временные диаграммы приоритетного шифратора</text>',
     ]
 
