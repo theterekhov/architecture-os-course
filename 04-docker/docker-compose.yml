@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    image: os-web:1.0
+    ports:
+      - "8085:8080"
+
+  second:
+    image: os-web:1.0
+    ports:
+      - "8086:8080"
